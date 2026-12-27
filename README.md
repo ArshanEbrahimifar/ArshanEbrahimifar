@@ -8,5 +8,5 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arshanebrahimifar/"><img src="./linkedin.svg" width="126" height="32" alt="Connect with Arshan Ebrahimifar on LinkedIn" /></a>
+  <img align="middle" src="https://streak-stats.demolab.com/?user=ArshanEbrahimifar&amp;mode=daily&amp;timezone=Europe%2FIstanbul&amp;hide_total_contributions=true&amp;hide_longest_streak=true&amp;card_width=230&amp;card_height=183&amp;border_radius=13&amp;background=0C0D0F&amp;border=35363A&amp;ring=ED8A2C&amp;fire=FF9E38&amp;currStreakNum=F6F4F0&amp;currStreakLabel=FF9E38&amp;dates=A9ADB4&amp;disable_animations=true" width="230" alt="GitHub Streak" />&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/arshanebrahimifar/"><img align="middle" src="./linkedin.svg" width="189" height="48" alt="LinkedIn" /></a>
 </p>
